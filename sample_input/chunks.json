@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with large language models. Instead of relying solely on the model's training data, RAG systems first retrieve relevant documents or passages from an external knowledge base, then use them as context when generating an answer.",
+    "similarity_score": 0.91,
+    "metadata": { "source": "intro_to_rag.pdf" }
+  },
+  {
+    "text": "Vector databases are a key component of RAG systems. They store document embeddings — dense numerical representations of text — and enable fast approximate nearest-neighbor search. Popular vector databases include ChromaDB, Pinecone, Weaviate, and FAISS.",
+    "similarity_score": 0.78,
+    "metadata": { "source": "vector_databases.pdf" }
+  },
+  {
+    "text": "Embedding models convert raw text into fixed-size numeric vectors. Sentence-transformers such as all-MiniLM-L6-v2 are commonly used for this purpose. The quality of embeddings directly affects retrieval accuracy in RAG systems.",
+    "similarity_score": 0.72,
+    "metadata": { "source": "embeddings_guide.pdf" }
+  },
+  {
+    "text": "Hallucination in LLMs refers to the generation of factually incorrect or unsupported statements. In RAG systems, hallucinations often occur when the model generates content that goes beyond the retrieved context. Evaluating hallucinations is an important step in building trustworthy AI applications.",
+    "similarity_score": 0.65,
+    "metadata": { "source": "llm_evaluation.pdf" }
+  },
+  {
+    "text": "The Groq API provides access to high-performance LLM inference using custom hardware. Models available on Groq include Meta's Llama 3 series, which can process thousands of tokens per second. Groq is commonly used for low-latency applications where fast response time is critical.",
+    "similarity_score": 0.42,
+    "metadata": { "source": "groq_overview.pdf" }
+  }
+]
